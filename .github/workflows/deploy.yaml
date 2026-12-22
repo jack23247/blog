@@ -27,6 +27,11 @@ jobs:
       - name: Install marmite
         run: curl -sS https://marmite.blog/install.sh | sh
 
+      - name: Set site URL
+        run: |
+          grep -q '^url:' content/marmite.yaml || \
+            echo 'url: https://jack23247.github.io/blog' >> content/marmite.yaml
+
       - name: Build site
         run: |
           export PATH="$HOME/.local/bin:$PATH"
