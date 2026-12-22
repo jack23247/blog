@@ -1,10 +1,6 @@
 ---
 title: "Highlights from Linux Day Milano 2022"
 date: 2022-11-01 22:45:00
-tags:
- - linux
- - conference
- - linuxday
 ---
 
 For the first time after the global pandemic we (UnixMiB) were able to organize another Linux Day and it's been an absolutely awesome experience. This year I decided not to bring a talk to the table and lean more onto the organization side instead. We had great participation, a lot of incredibly competent and talented people, and were able to build solid relationships. It was a really fun successful event that helped us renew interest in our LUG and in the Open Source movement, and we're all looking forward to next year's round.

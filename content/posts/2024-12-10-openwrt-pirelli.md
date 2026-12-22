@@ -1,11 +1,6 @@
 ---
 title: "OpenWRT on the Pirelli DRG-A226M"
 date: 2024-12-10 10:10:30
-tags:
- - software
- - linux
- - hacking
- - openwrt
 ---
 
 Did you know that Pirelli, besides making F1 cars spin on water, used to have a subsidiary that manufactured broadband networking equipment? Pirelli Broadband Solutions SpA (PBS) was a wholly owned subsidiary of the tire manufacturing company, which is headquartered here, just a few meters from our University's buildings. As far as I know, PBS went public in 2000, and by 2001 entered [a partnership agreement](https://www.fastweb.it/corporate/media/comunicati-stampa/pirelli-broadband-solutions-partner-tecnologico-di-fastweb-per-la-nuova-rete-a-banda-larga-next-generation-access-network/?lng=EN) with Fastweb for supplying ADSL and FTTH modem/router equipment to consumers. This led to some interesting Pirelli-branded devices which entered many people's homes in one way or another. Pirelli sold PBS to ADB Solutions a few years later, in 2010, when they were restructuring (possibly due to a certain disruptive economic event that happened in 2008).

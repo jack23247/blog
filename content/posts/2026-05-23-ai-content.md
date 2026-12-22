@@ -1,9 +1,6 @@
 ---
 title: "The genAI conundrum"
 date: 2026-05-23 17:23:40
-tags:
- - ai
- - content
 ---
 
 Up until this point (including this article), I believe I have never used any genAI tool to write on this blog. Not that I don't use ChatGPT to help me brainstorm or anything, but I have just never felt the need to do so on the blog. The only tools I use are spell and syntax checkers (I like Grammarly (not a sponsored ad (if you want to sponsor me, you're welcome (this is turning into LISP)))) to help me fix the inevitable mistakes that my flows of consciousness usually contain.

@@ -1,14 +1,6 @@
 ---
 title: "Using Clear Linux as a daily driver"
 date: 2020-03-03 03:57:00
-tags:
- - linux
- - configuration
- - thinkpad
- - modern
- - power
- - software
- - battery
 ---
 
 >  Clear Linux as a desktop distribution is [dead](https://community.clearlinux.org/t/changes-coming-to-clear-linux-direction/4337). Long live Clear Linux as a cloud and server distribution.

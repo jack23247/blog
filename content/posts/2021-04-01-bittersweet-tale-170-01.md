@@ -1,15 +1,6 @@
 ---
 title: "The bittersweet tale of the 9406-170"
 date: 2021-04-01 13:35:00
-tags:
- - as400
- - system
- - os400
- - hardware
- - disk
- - ibm
- - expansion
- - psu
 ---
 
 I recently recovered an AS/400 9406-170 with an expansion chassis I got for scrap value: the seller advertised it as "barely functioning, can't find VGA port", but since it is quite loaded I decided to at least try and save the disks. 

@@ -1,15 +1,6 @@
 ---
 title: "Two years of Linux Day Milano"
 date: 2019-12-01 02:13:00
-tags:
- - linux
- - conference
- - linuxday
- - ibm
- - mainframe
- - ai
- - history
- - retro
 ---
 
 Since 2017 I've been studying computer science in *Università degli Studi di Milano-Bicocca*, and after a couple months I joined UnixMiB, the students' Linux User Group.

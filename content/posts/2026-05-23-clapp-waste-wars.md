@@ -1,10 +1,6 @@
 ---
 title: "Book Review - Waste Wars"
 date: 2026-05-23 16:02:24
-tags:
- - book
- - literature
- - waste
 ---
 
 Happy 2026 to anyone who is reading my ramblings! The bulk of this article was written in January, then life happened, and I forgot to publish it. Regardless, welcome to this new installment of Book Review (which used to be called Quarterly Book Review, but I've given up on that long ago), where we'll be talking about what happens to our dirty trash.

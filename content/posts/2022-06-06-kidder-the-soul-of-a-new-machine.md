@@ -1,10 +1,6 @@
 ---
 title: "Quarterly Book Review - The Soul of a New Machine"
 date: 2022-06-06 19:15:00
-tags:
- - book
- - literature
- - data-general
 ---
 
 Welcome to the first instalment in this new series of articles titled "Quarterly Book Review". In this series I'll (randomly) pick a book I've read either recently or I'm very fond of and try my best to review it.

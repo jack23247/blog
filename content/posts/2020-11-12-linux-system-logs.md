@@ -1,13 +1,6 @@
 ---
 title: "Analyzing the various Linux system logs"
 date: 2020-11-12 03:10:00
-tags:
- - linux
- - system
- - logs
- - admin
- - kernel
- - systemd
 ---
 
 Yesterday I've been asked by a friend who is currently working on an autonomous driving platform, running ROS on Ubuntu Linux, how to understand what caused the system to hang: she told me that the computer controlling the platform suddenly had a stroke (that luckily had no adverse consequences, but could have been way worse) and that she seriously wanted to find out what happened.

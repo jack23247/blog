@@ -1,10 +1,6 @@
 ---
 title: "~~Quarterly~~ Book Review - When We Cease to Understand the World"
 date: 2023-10-19 10:19:00
-tags:
- - book
- - literature
- - science
 ---
 
 Dear readers: life has been busier than ever. My hobbies have escalated dramatically and I've taken up projects such as rewiring the basement, fabricating my own pieces of furniture and changing the head gasket on my car. Of course, time and energy are not infinite and I had to reduce my efforts in other areas of interest, like playing with old computers and, thus, writing articles for this blog.

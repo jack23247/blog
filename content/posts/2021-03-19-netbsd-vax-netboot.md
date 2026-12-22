@@ -1,17 +1,6 @@
 ---
 title: "Booting NetBSD/VAX 1.5.3 from network on a MicroVAX 3300"
 date: 2021-03-19 19:17:00
-tags:
- - vax
- - system
- - digital
- - network
- - netboot
- - netbsd
- - bsd
- - unix
- - disk
- - retrocomputing
 ---
 
 Since I've owned my MicroVAX, it's always had some kind of problem with its peripherals: someone had left the tape in the TK50 for years and it was completely seized, one of the RF30 DSSI drives was DOA, and the other one started acting up some years later rendering the system unusable. Since it's one of my favorite machines, I've decided that one day or another I'd make it boot again: since a QBUS SCSI adapter and a SCSI2SD device could potentially cost me a grand, I've decided that the fastest and more flexible way to do so would be setting up a computer for booting it from the network.

@@ -1,11 +1,6 @@
 ---
 title: "Reading Incremental Rotary Encoders in Quadrature in Software via GPIO"
 date: 2024-05-29 13:20:00
-tags:
- - encoder
- - coderbot
- - hardware
- - software
 ---
 
 Incremental Encoders (IE) utilize two out-of-phase channels to carry information about the direction and speed of motion of a rotating shaft, such as the output of a motor or the scrolling of a mouse wheel's axis.

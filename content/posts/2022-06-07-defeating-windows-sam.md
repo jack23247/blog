@@ -1,11 +1,6 @@
 ---
 title: "Defeating Windows' SAM"
 date: 2022-06-07 00:10:00
-tags:
- - windows
- - security
- - sam
- - password
 ---
 
 It is well known that Windows NT's Security Account Manager (SAM) wasn't all that sophisticated in the early days of NT, and that it can easily be circumvented. This can be useful if you're a retro-tech junkie as you'll often stumble across systems with unknown passwords, or forget which password did you use when you set up that old box.

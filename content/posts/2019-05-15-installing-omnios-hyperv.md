@@ -1,11 +1,6 @@
 ---
 title: "Running OmniOS CE on Hyper-V"
 date: 2019-05-15 11:30:00
-tags:
- - virtualization
- - unix
- - microsoft
- - hyperv
 ---
 
 OmniOS Community Edition is a Unix distribution based on Illumos, the modern and open OpenSolaris based kernel. OmniOS is blazingly fast and packs a lot of features but, most importantly, it supports a wide range of hypervisors, [including Hyper-V](<https://github.com/omniosorg/omnios-build/blob/r151030/doc/ReleaseNotes.md>).

@@ -1,12 +1,6 @@
 ---
 title: "Installing NetBSD on woefully underpowered hardware"
 date: 2024-01-21 15:29:00
-tags:
- - netbsd
- - bsd
- - unix
- - retrocomputing
- - fun
 ---
 
 It's no secret I have a knack for weird and generally useless computing devices. Today, I'll dive into the wonderful world of NetBSD, and how I installed the most ported OS of all time on those woefully underpowered gizmos. Oh, right, happy 2024!

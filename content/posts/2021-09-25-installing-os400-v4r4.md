@@ -1,12 +1,6 @@
 ---
 title: "Installing OS/400 V4R4 on an AS/400 Model 150"
 date: 2021-09-25 10:20:00
-tags:
- - as400
- - system
- - os400
- - software
- - ibm
 ---
 
 Back in June I got a pallet of AS/400 stuff from a fellow collector who is downsizing his rather impressive collection. The haul included a pair of model 150s that were either missing this or that thing, and most importantly didn't have any DASD: since I was able to combine the two machines into a working and good-looking system, I figured that the drives that came with `44-L5517` (aka the system from [the backyard](https://jack23247.github.io/blog/hardware/core-transfer/)) could be rehoused. While the system IPLed fine with the new core, the ASP was full of <s>old payroll crud</s> sensitive business data, so I decided to give it some new life with a fresh V4R4 installation.

@@ -1,15 +1,6 @@
 ---
 title: "Installing Solaris 10 on a Sun Netra T1 from the network"
 date: 2021-05-10 23:20:00
-tags:
- - server
- - laptop
- - unix
- - solaris
- - sun
- - netra
- - netboot
- - network
 ---
 
 Since acquiring a Sun UltraSCSI disk array, I've decided to revive an old [Netra T1](https://dogemicrosystems.ca/pub/Sun/System_Handbook/Sun_syshbk_V4.1/Systems/Netra_T1_AC200/Netra_T1_AC200.html) (`aldebaran.local.net`) I had lying around to make an Unix media box. Since I'm a cheapskate and I didn't want to buy a blank DVD to install Solaris (and partly because the T1 does not have a DVD drive), I decided that netbooting would be the sanest option.

@@ -1,11 +1,6 @@
 ---
 title: "Bad GPU performance? Blame your drivers!"
 date: 2022-04-29 18:08:00
-tags:
- - personal
- - gaming
- - nvidia
- - windows-xp
 ---
 
 > [2022-06-06:jack23247](jack23247@pm.me) Good news and bad news: the system has suffered a critical failure due to a faulty PSU, that rendered the OS unbootable: funnily enough, the failure mode was...  corruption of `MSVCP600.DLL`! I was able to recover my data and to reinstall the OS, this time using the AHCI driver instead. Keep in mind that, no matter which driver revision I used, sometimes the I/O perfomance jitters. If you have such a system and know a solution, please get in touch!  

@@ -1,14 +1,6 @@
 ---
 title: "Core Transfer"
 date: 2021-01-20 11:35:00
-tags:
- - as400
- - system
- - os400
- - hardware
- - disk
- - core
- - ibm
 ---
 
 

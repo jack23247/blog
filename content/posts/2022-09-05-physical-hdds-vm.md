@@ -1,10 +1,6 @@
 ---
 title: "Installing an OS to a physical hard disk using a VM"
 date: 2022-09-05 15:00:00
-tags:
- - vm
- - disk
- - external
 ---
 
 Alright, this is a quickie. In an ill-fated attempt to install OS/2 Warp 4.52 to the [bespoke IGEL D210 thin client](https://jack23247.github.io/blog/sysadm/alpine-igel/), I ~~re~~learned that you can use a physical hard disk (or to a CF card, or any other block device for that matter) with a virtual machine. And it's not even that hard!

@@ -1,12 +1,6 @@
 ---
 title: "IBM 3151 Shenanigans!"
 date: 2024-06-22 18:00:10
-tags:
- - retrocomputing
- - hardware
- - software
- - linux
- - freebsd
 ---
 
 I recently got an IBM 3151 ASCII Display Station, which is a (somewhat) VT100-compatible terminal with a nice IBM look and feel to it. My unit has a green tube and closely matches the InfoWindow II Twinax terminals I'm used to, plus it uses a Model M keyboard instead of the crappy rubber-dome keyboards other manufacturers liked to use at the time.

@@ -1,6 +1,6 @@
 name: /var/log/syslog
 tagline: jack23247's blog
-url: https://jack23247.github.io/blog
+# url: https://jack23247.github.io/blog
 pagination: 5
 enable_search: true
 search_show_matches: true
@@ -14,7 +14,6 @@ authors:
       - ["GitHub", "https://github.com/jack23247"]
 menu:
   - ["About", "about.html"]
-  - ["Tags", "tags.html"]
   - ["Archive", "archive.html"]
   - ["GitHub", "https://github.com/jack23247"]
 extra:

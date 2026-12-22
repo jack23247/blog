@@ -1,14 +1,6 @@
 ---
 title: "Building the `PREEMPT_RT`-patched Linux Kernel"
 date: 2021-05-29 01:05:00
-tags:
- - kernel
- - realtime
- - university
- - research
- - robotics
- - lowlatency
- - linux
 ---
 
 > ***Note to reader***

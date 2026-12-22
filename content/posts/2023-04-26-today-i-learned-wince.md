@@ -1,12 +1,6 @@
 ---
 title: "Today I Learned... about Windows CE!" 
 date: 2023-04-26 10:00:00
-tags:
- - kernel 
- - windows
- - ce
- - ce 6.0
- - source
 ---
 
 I've been wondering about the internals of Windows CE today and I learned that the Kernel of CE 6.0 has been released under a semi-open source, with a "shared source" model. This is a great opportunity to learn how an independently designed OS works internally.

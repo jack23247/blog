@@ -1,13 +1,6 @@
 ---
 title: "From Excel to automation with Ruby"
 date: 2019-06-02 21:47:00
-tags:
- - ruby
- - csv
- - excel
- - data
- - batch
- - windows
 ---
 
 For the last few days I've been working in tech support for a large company: I've been hired to assist in backing up, mastering and restoring a couple of computers. As I pointed out the need to automate some trivial tasks, our manager gave us an Excel sheet containing data about the machines we need to work on. 

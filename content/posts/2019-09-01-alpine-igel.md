@@ -1,11 +1,6 @@
 ---
 title: "Thin client tales: installing Alpine on an IGEL D210"
 date: 2019-09-01 22:46:00
-tags:
- - linux
- - thin client
- - networking
- - updates
 ---
 
 Some time ago, the warehouse manager at work came to me, knowing well that I collect junk, carrying three unassuming cardboard boxes: "Do you want these?" "Yes.", I answered straight away: thus, I was now in possession of a couple IGEL D210 thin clients which have [incredible specs](https://www.parkytowers.me.uk/thin/Igel/ud/ud2/D210/) and run Linux out of the box. After attempting to install various versions of Windows for *lulz*, I've settled on building a small Alpine Linux box I could use as a microserver. 
