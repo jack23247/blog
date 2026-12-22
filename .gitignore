@@ -1,6 +1,4 @@
-_site
-.sass-cache
-.jekyll-metadata
-Gemfile.lock
+site/
+.preview/
 .vs
 .idea
