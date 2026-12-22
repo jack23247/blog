@@ -26,7 +26,7 @@ There is exactly one loophole in this whole licensing ordeal: the 9401-150. The 
 
 There are so many 150s here that you might literally come across one by chance, like I did with one of those I acquired. In December 2019, out of the blue, I got this message from a friend: 
 
-<img src="https://raw.githubusercontent.com/jack23247/blog/master/img/msgkug150.png" alt="msgkug150" style="zoom: 80%;" />
+<img src="/media/msgkug150.png" alt="msgkug150" style="zoom: 80%;" />
 
 ...and let's just admit I was a bit _too_ excited.
 
@@ -45,7 +45,7 @@ Being unable to make it progress further I was left wondering about what actuall
 
 After having a talk with the small yet incredibly talented group of AS/400 hobbyists on Discord, I've decided to try and swap in the  DASD set (which I'll refer to as "core" from now on) from the spares machine to the working one, to see if it would IPL. My concern was that the core from the working machine could be crippled as the MFIOA could mix the disks up and "forget" the load source: this later turned out to be wrong, since the ASP geometry is stored on the load source and the MFIOA has to look for it on each IPL anyway.
 
-<img src="https://raw.githubusercontent.com/jack23247/blog/master/img/the_good_and_cores.jpg" alt="the_good_and_cores" style="zoom: 33%;" />
+<img src="/media/the_good_and_cores.jpg" alt="the_good_and_cores" style="zoom: 33%;" />
 
 
 

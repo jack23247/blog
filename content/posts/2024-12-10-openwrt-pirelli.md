@@ -7,7 +7,7 @@ Did you know that Pirelli, besides making F1 cars spin on water, used to have a 
 
 Pirelli and ADB routers/modems were very popular in Italy thanks to those partnerships with ISPs, who insist on giving you a modem "for free" even if you tell them you already have one[^isps]; this results in people often accumulating old routers and boxes that they've no use for, like the DRG-A226M that is the protagonist of this article.
 
-![drg](https://raw.githubusercontent.com/jack23247/blog/master/img/drg-a226m.webp)
+![drg](/media/drg-a226m.webp)
 
 [^isps]: This is for their own convenience, of course: since you have the right to change your ISP whenever you want, the providers charge you a very small fee for the router over a long period (usually a 24-month-minimum span) to keep you from changing, as you risk paying a steep fine if you recede early because "you're still paying for the router", and that constitutes a breach of contract... clever. 
 

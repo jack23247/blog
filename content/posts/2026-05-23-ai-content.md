@@ -24,7 +24,7 @@ Of course, people make stuff up all the time as well, which makes it even more l
 
 To sum up, I believe AI is like the Force (or those jokes that begin with _In Soviet Russia..._) - if you don't learn how to use it, it will end up using you. As master Yoda would put it:
 
-![yoda-ai](https://raw.githubusercontent.com/jack23247/blog/master/img/yoda-ai.png)
+![yoda-ai](/media/yoda-ai.png)
 
 ...or something along those lines. Yadda, yadda, yadda. I still prefer the dark side.
 

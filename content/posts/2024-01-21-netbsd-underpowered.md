@@ -7,9 +7,9 @@ It's no secret I have a knack for weird and generally useless computing devices.
 
 <table style="width: 100%">
 <tr>
-<td><img src="https://raw.githubusercontent.com/jack23247/blog/master/img/raspberry-pi-logo-1.png" alt="rpi" style="height: 7em;" /></td>
-<td><img src="https://raw.githubusercontent.com/jack23247/blog/master/img/NetBSD.png" alt="netbsd" style="height: 7em;" /></td>
-<td><img src="https://raw.githubusercontent.com/jack23247/blog/master/img/via_eden-1_6648_1.png" alt="eden" style="height: 7em;" /></td>
+<td><img src="/media/raspberry-pi-logo-1.png" alt="rpi" style="height: 7em;" /></td>
+<td><img src="/media/NetBSD.png" alt="netbsd" style="height: 7em;" /></td>
+<td><img src="/media/via_eden-1_6648_1.png" alt="eden" style="height: 7em;" /></td>
 </tr>
 </table>
 
