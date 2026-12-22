@@ -15,7 +15,7 @@ menu:
 - - GitHub
   - https://github.com/jack23247
 extra:
-  colorscheme: typewriter
+  colorscheme: github
   colorscheme_toggle: true
   static_folders:
   - static
