@@ -42,13 +42,13 @@ $ make menuconfig
 ```
 
 <p style="vertical-align:middle;">
-<img src="/media/menuconfig-main.png" alt="menuconfig-main" style="zoom: 100%;" />
+<img src="media/menuconfig-main.png" alt="menuconfig-main" style="zoom: 100%;" />
 <br><i>The colorful interface presented by <tt>menuconfig</tt></i>
 </p>
 `menuconfig` is an `ncurses`-based tool that lets us modify the kernel parameters so we can obtain different configurations. Many aspects of the kernel's behavior can be changed by recompiling it with different options, but let's focus specifically on the ones we need: open **General Setup → Preemption Model** and select **Fully Preemptible Kernel (Real-Time)** instead of Voluntary Kernel Preemption (Desktop).
 
 <p style="vertical-align:middle;">
-<img src="/media/menuconfig-sched.png" alt="menuconfig-sched" style="zoom: 100%;" />
+<img src="media/menuconfig-sched.png" alt="menuconfig-sched" style="zoom: 100%;" />
 <br><i>Selecting the scheduling policy</i>
 </p>
 

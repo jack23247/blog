@@ -23,7 +23,7 @@ First of all, we need to build a loopback adapter to check if the terminal works
 - Connect pins #5 (CTS) and #4 (RTS) together;
 - Connect pins #3 (RX) and #2 (TX) together.
 
-<img src="/media/3151_adapt.png" alt="loopback-adapter" style="width: 21em;" />
+<img src="media/3151_adapt.png" alt="loopback-adapter" style="width: 21em;" />
 
 > If you need a refresher on which pin does what, look no further than [Lammert Bies' guide](https://www.lammertbies.nl/comm/cable/rs-232), which is the best introduction to RS232 I found.
 
@@ -57,7 +57,7 @@ Grab a female DB9 connector and attach it as follows:
 - Connect pin #3 on the DB25 plug to pin #3 on the DB9 plug (Receive Data);
 - Connect pin #2 on the DB25 plug to pin #2 on the DB9 plug (Transmit Data).
 
-<img src="/media/3151_adapt_2.png" alt="db9-adapter" style="width: 36em;" />
+<img src="media/3151_adapt_2.png" alt="db9-adapter" style="width: 36em;" />
 
 If all went well, you should now be able to use a straight-through DB9 cable to attach the terminal to an USB UART or a real serial port on any computer, as long as the parameters match.
 
@@ -145,7 +145,7 @@ linux# find /usr/share/terminfo -name ibm3151
 
 You can safely ignore all of `tic`'s complaints, as they don't affect `ibm3151`. Now you should be able to `export TERM=ibm3151` and use goodies such as `clear` and `nmon` from your terminal!
 
-<img src="/media/ibm3151.jpg" alt="ibm3151" style="width: 35em;" />
+<img src="media/ibm3151.jpg" alt="ibm3151" style="width: 35em;" />
 
 Here you can see the 3151 running `top` in all of its glory.
 

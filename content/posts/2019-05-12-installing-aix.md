@@ -7,7 +7,7 @@ The IBM RS/6000 43P Model 100 (7248-100) is an entry-level workstation made by I
 
 ## Obtaining the OS images
 
-![aix](/media/aix.png)
+![aix](media/aix.png)
 
 AIX 4.3.3 has been preserved and installation images are downloadable from [WinWorld](https://winworldpc.com/product/aix/43x). For a minimal install you'll need only the first disk, but I suggest you also burn at least the **Bonus Pack CD 1**, which contains much needed manual pages.
 

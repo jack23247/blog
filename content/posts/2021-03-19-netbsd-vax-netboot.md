@@ -15,7 +15,7 @@ It took me several tries to get this working: the first time I succeded, it was 
 
 Oh well, at least I took the time to write down notes this time.
 
-<img src="/media/vupsmeme.png" style="zoom: 50%;" />
+<img src="media/vupsmeme.png" style="zoom: 50%;" />
 
 
 
@@ -346,7 +346,7 @@ edmonton# mv usr/* ../usr/
 
 ## Configuring
 
-![](/media/find_not_found.png)
+![](media/find_not_found.png)
 
 ### Off-line configuration
 

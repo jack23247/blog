@@ -32,7 +32,7 @@ The following animations show how rotation is encoded using two sensors and a co
 
 <img src="https://lastminuteengineers.b-cdn.net/wp-content/uploads/arduino/rotary-encoder-working-animation.gif" alt="rotary-enc-gif" style="width: 35em;" />
 
-<img src="/media/enc-chan.gif" alt="chan-gif" style="width: 25em;" />
+<img src="media/enc-chan.gif" alt="chan-gif" style="width: 25em;" />
 
 ## Decoding an IE in software
 
@@ -48,7 +48,7 @@ The [CoderBot platform](https://dev.coderbot.org/), for example, uses a Raspberr
 
 The following diagram illustrates all valid state transitions of a state machine using a 2-bit word to represent the two channels (the MSB represents channel A, in this case).
 
-<img src="/media/fsm_rqe.png" alt="fsm-rqe" style="width: 20em;" />
+<img src="media/fsm_rqe.png" alt="fsm-rqe" style="width: 20em;" />
 
 If channel A *leads* channel B, the motor is spinning clockwise[^3], and vice versa. Note how transitions between states `00` and `11`, and between `10` and `01` are not valid: this can be easily detected by ensuring that only one bit changes at a time.
 

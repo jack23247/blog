@@ -26,7 +26,7 @@ Let's try and analyze all of them.
 
 The several copies of `boot.log` kept here represent an exact copy of the boot console messages, plus some timestamping. They're useful to determine the root cause of a boot problem, be it a delay or hanging before reaching the multiuser target (in case we're running `systemd`) or the login prompt.
 
-<img src="/media/case_of_systemd.jpg" alt="incaseofsystemd" style="zoom:75%;" />
+<img src="media/case_of_systemd.jpg" alt="incaseofsystemd" style="zoom:75%;" />
 
 Here's an excerpt from my `boot.log.1`:
 

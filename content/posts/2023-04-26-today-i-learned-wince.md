@@ -40,14 +40,14 @@ A cursory look at the [Release Notes](https://ia804506.us.archive.org/view_archi
 
 I downloaded the DVD and tried to run it on a Windows 10 VM on a whim. The installer barfed because it could find neither .NET 2.0 nor Visual Studio 2005 with the proper component installed.
 
-![cesource_nosdk](/media/cesource_nosdk.png)
+![cesource_nosdk](media/cesource_nosdk.png)
 
 Luckily, whoever built the MSI allowed for installing "ONLY the Shared Source feature", so I pressed on. After inserting the product key and selecting the Shared Source component for installation, I was presented with the license agreement for the Sources.
 
-<!-- ![cesource_prodkey](/media/cesource_prodkey.png) 
-![cesource_features](/media/cesource_features.png) -->
+<!-- ![cesource_prodkey](media/cesource_prodkey.png) 
+![cesource_features](media/cesource_features.png) -->
 
-![cesource_srclic](/media/cesource_srclic.png)
+![cesource_srclic](media/cesource_srclic.png)
 
 I only gave it a brief glance but I can tell you that this is not an OSI approved license, and it seems to me like it's essentially meant for OEMs to develop and market their own OS extensions.
 

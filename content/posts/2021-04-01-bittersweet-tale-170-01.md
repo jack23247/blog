@@ -44,7 +44,7 @@ And you know what? This is great! We know that the battery went dry a long time 
 
 ### Side D to the rescue
 
-![](/media/170_loading_slic_dst.jpg)
+![](media/170_loading_slic_dst.jpg)
 
 
 I decided to attempt a manual IPL from side D, and I got `B1014507` (load source not ready): this, again, was expected as the system was trying to IPL from the SLIC CD. The problem is that, even after inserting V4R4 I_BASE_01, it would repeatedly fail: the CD-ROM drive was dirty enough that it had trouble reading the disk! After a good cleaning, all was well and I could IPL to DST, and perform an IOP Data Cache Reclaim operation. 
