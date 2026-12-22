@@ -1,0 +1,4 @@
+/* Use Segoe UI where available; fall back to the system UI font elsewhere. */
+:root {
+  --pico-font-family: "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+}
