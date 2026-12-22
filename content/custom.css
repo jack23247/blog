@@ -13,6 +13,39 @@
   font-display: swap;
 }
 
-:root {
-  --pico-font-family: "Selawik", "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+/* MonotionalSZ: humanist monospace with slashed zero, subset of Monotional v3.0 (OFL-1.1). */
+@font-face {
+  font-family: "MonotionalSZ";
+  src: url("fonts/monotional-sz-400.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
 }
+
+@font-face {
+  font-family: "MonotionalSZ";
+  src: url("fonts/monotional-sz-400-italic.woff2") format("woff2");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "MonotionalSZ";
+  src: url("fonts/monotional-sz-700.woff2") format("woff2");
+  font-weight: 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "MonotionalSZ";
+  src: url("fonts/monotional-sz-700-italic.woff2") format("woff2");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+:root {
+  --pico-font-family: "Segoe UI", "Selawik", sans-serif;
+  --pico-font-family-monospace: "MonotionalSZ", ui-monospace, "SF Mono", Menlo, Consolas, monospace, var(--pico-font-family-emoji);
+}
+
