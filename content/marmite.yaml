@@ -17,6 +17,7 @@ menu:
   - ["Archive", "archive.html"]
   - ["GitHub", "https://github.com/jack23247"]
 extra:
+  colorscheme: typewriter
   colorscheme_toggle: true
   static_folders:
     - static
