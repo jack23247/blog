@@ -1,4 +1,18 @@
-/* Use Segoe UI where available; fall back to the system UI font elsewhere. */
+/* Selawik: Microsoft's open-source Segoe UI replacement (OFL-1.1, see fonts/LICENSE.txt). */
+@font-face {
+  font-family: "Selawik";
+  src: url("fonts/selawik-latin-400-normal.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Selawik";
+  src: url("fonts/selawik-latin-700-normal.woff2") format("woff2");
+  font-weight: 700;
+  font-display: swap;
+}
+
 :root {
-  --pico-font-family: "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+  --pico-font-family: "Selawik", "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
 }
