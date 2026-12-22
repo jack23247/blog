@@ -1,0 +1,4 @@
+{% if name in site.authors and site.authors[name].avatar %}
+{% set author = site.authors[name] %}
+<img src="{{url_for(path=author.avatar)}}" alt="{{ author.name }}" class="avatar u-photo">
+{% endif %}

@@ -7,11 +7,6 @@ default_author: jack23247
 authors:
   jack23247:
     name: jack23247
-    avatar: media/me.png
-    bio: PhD Student @ University of Milano-Bicocca
-    links:
-    - - GitHub
-      - https://github.com/jack23247
 menu:
 - - About
   - about.html
